@@ -18,7 +18,7 @@
 
   <build>
     <sourceDirectory>src</sourceDirectory>
-
+	<finalName>java-servlet-example</finalName>
     <resources>
       <resource>
         <directory>src</directory>
@@ -31,15 +31,15 @@
     <plugins>
       <plugin>
         <artifactId>maven-compiler-plugin</artifactId>
-        <version>3.5.1</version>
+        <version>3.13.0</version>
         <configuration>
-          <source>1.7</source>
-          <target>1.7</target>
+          <source>24</source>
+          <target>24</target>
         </configuration>
       </plugin>
       <plugin>
         <artifactId>maven-war-plugin</artifactId>
-        <version>2.6</version>
+        <version>3.3.2</version>
         <configuration>
           <warSourceDirectory>WebContent</warSourceDirectory>
           <failOnMissingWebXml>false</failOnMissingWebXml>
